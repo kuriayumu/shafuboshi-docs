@@ -96,7 +96,8 @@
     <h2>1. 取得する権限と利用目的</h2>
     <ul>
       <li><strong>スクリーンタイム（FamilyControls / DeviceActivity / ManagedSettings）</strong>：ユーザーが自ら選んだアプリ・カテゴリ・Webサイトを就寝時間帯のみ制限するために使用します。選択情報や設定は端末内のApp Group領域にのみ保存され、開発者を含む外部へ送信されることはありません。</li>
-      <li><strong>カレンダー（EventKit）</strong>：翌日の最初の予定および当日の最終予定の時刻を読み取り、就寝・起床目安時刻を端末内で自動計算するためだけに使用します。予定内容が外部サーバーへ送信されることはありません。</li>
+      <li><strong>カレンダー（EventKit）</strong>：予定の表示・追加・編集（iPhone標準設定のGoogleカレンダー等との同期）および、翌日の最初の予定・当日の最終予定から就寝・起床目安時刻を端末内で自動計算するために使用します。予定内容が開発者の外部サーバーへ送信されることはありません。</li>
+      <li><strong>カメラ（任意：二度寝防止の写真ミッション）</strong>：ユーザーが任意で登録した場所（ドアノブ・洗面所など）を朝に撮影し、端末内の画像照合（Apple Vision）でおはよう音楽とロックを解除するために使用します。登録写真および撮影写真はiPhone端末内のみで処理・保存され、外部サーバーへ送信されることはありません。</li>
       <li><strong>マイク（録音機能）</strong>：ユーザーが任意でおやすみ用ボイスを録音し、端末内で再生するために使用します。録音音声および取り込んだ音声ファイルは端末内にのみ保存されます。</li>
     </ul>
 
@@ -112,7 +113,7 @@
 
     <hr>
     <h2>Privacy Policy (English Summary)</h2>
-    <p>ShafuBoshi processes all Screen Time (FamilyControls) selections, Calendar (EventKit) schedules, and optional voice recordings strictly on-device. No personal data, app usage information, calendar events, or audio recordings are ever transmitted to external servers, third parties, or advertising SDKs.</p>
+    <p>ShafuBoshi processes all Screen Time (FamilyControls) selections, Calendar (EventKit) schedules, optional voice recordings, and optional Photo Mission camera matching (Apple Vision) strictly on-device. No personal data, app usage information, calendar events, photos, or audio recordings are ever transmitted to external servers, third parties, or advertising SDKs.</p>
   </article>
 </main>
 </body>
