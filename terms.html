@@ -4,54 +4,109 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>利用規約｜しゃふボーシ</title>
+<link rel="icon" type="image/png" href="./images/favicon.png">
+<link rel="apple-touch-icon" href="./images/icon-main.png">
 <style>
+  :root {
+    --bg: #f8f8f6;
+    --surface: #ffffff;
+    --ink: #19191c;
+    --muted: #66666e;
+    --line: #e7e7e3;
+    --navy: #1b243b;
+  }
+  * { box-sizing: border-box; }
   body {
     margin: 0;
-    padding: 32px 20px 60px;
-    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", sans-serif;
-    background: #141a2b;
-    color: #e5e7eb;
-    line-height: 1.75;
+    padding: 36px 20px 72px;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
   }
-  .container {
-    max-width: 720px;
+  main {
+    max-width: 640px;
     margin: 0 auto;
-    background: #1b2438;
-    border-radius: 20px;
-    padding: 28px 24px;
-    border: 1px solid rgba(255,255,255,0.1);
   }
-  h1 { margin-top: 0; font-size: 24px; color: #fde68a; }
-  h2 { font-size: 16px; color: #93c5fd; margin-top: 24px; }
-  p, li { font-size: 14px; color: #d1d5db; }
-  .updated { font-size: 12px; color: #94a3b8; }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+  .back:hover { color: var(--ink); }
+  .back img {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+  }
+  article {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 28px 24px;
+  }
+  h1 {
+    margin: 0 0 6px;
+    font-size: 21px;
+    font-weight: 700;
+  }
+  .updated {
+    margin: 0 0 22px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  h2 {
+    margin: 24px 0 8px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  p, li {
+    font-size: 14px;
+    color: #3a3a42;
+  }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--navy); }
 </style>
 </head>
 <body>
-<div class="container">
-  <h1>利用規約（しゃふボーシ）</h1>
-  <p class="updated">最終更新日：2026年12月</p>
+<main>
+  <a class="back" href="./">
+    <img src="./images/icon-main.png" alt="">
+    <span>← しゃふボーシ サポートへ戻る</span>
+  </a>
 
-  <h2>1. 本アプリの目的</h2>
-  <p>本アプリは、ユーザー自身の夜間のスマートフォン利用管理および生活リズムの自己管理を支援するツールです。医療行為・睡眠障害の診断や治療を目的としたものではありません。</p>
+  <article>
+    <h1>利用規約</h1>
+    <p class="updated">最終更新日：2026年12月</p>
 
-  <h2>2. 機能の動作および免責事項</h2>
-  <ul>
-    <li>本アプリのアプリ制限機能および通知機能は、iOSのシステム仕様（Screen Time API等）に依存します。端末の再起動、OS設定での権限変更、バッテリー切れ等により、意図した時刻に制限や通知が作動しない場合があります。</li>
-    <li>本アプリの利用または利用不能によって生じた遅刻・機会損失等の損害について、開発者は故意または重過失がある場合を除き責任を負いかねます。重要な起床予定にはiPhone標準の時計アプリ等の併用を推奨します。</li>
-  </ul>
+    <h2>1. 本アプリの目的</h2>
+    <p>本アプリは、ユーザー自身の夜間のスマートフォン利用管理および生活リズムの自己管理を支援するツールです。医療行為や睡眠障害の診断・治療を目的としたものではありません。</p>
 
-  <h2>3. Premiumプラン（自動更新サブスクリプションおよび買い切り）</h2>
-  <ul>
-    <li>料金は購入確定時にユーザーのApple Accountに請求されます。</li>
-    <li>サブスクリプション（月額・年額）は、現在の契約期間終了の24時間前までにキャンセルされない限り、同期間・同額で自動更新されます。</li>
-    <li>買い切りプラン（ずっとPremium）は1回限りの請求であり、自動更新されません。すでにサブスクリプションをご契約中に買い切りプランをご購入いただいた場合は、二重課金を防ぐため、iPhoneの「設定」→「Apple Account」→「サブスクリプション」より自動更新の解約手続きを行ってください。</li>
-    <li>解約およびプラン管理は、iPhoneの「設定」→「Apple Account」→「サブスクリプション」からいつでも行えます。</li>
-    <li>無料トライアル期間が提供される場合、期間終了の24時間前までに解約しない限り有料プランへ自動移行します。</li>
-  </ul>
+    <h2>2. 機能の動作および免責事項</h2>
+    <ul>
+      <li>本アプリのアプリ制限機能および通知機能は、iOSのシステム仕様（Screen Time API等）に依存します。端末の再起動、OS設定での権限変更、バッテリー切れ等により、意図した時刻に制限や通知が作動しない場合があります。</li>
+      <li>本アプリの利用または利用不能によって生じた遅刻・機会損失等の損害について、開発者は故意または重過失がある場合を除き責任を負いかねます。重要な起床予定にはiPhone標準の「時計」アプリ等の併用を推奨します。</li>
+    </ul>
 
-  <h2>4. お問い合わせ</h2>
-  <p>お問い合わせ：<a href="https://docs.google.com/forms/d/e/1FAIpQLSfGh4l4Fw_KhJbmuU3XAJ-YnuBfkEx0K8-0m0O3YwoOx2pWrA/viewform" target="_blank" rel="noopener noreferrer" style="color:#93c5fd;">しゃふボーシ お問い合わせフォーム</a></p>
-</div>
+    <h2>3. Premiumプラン（自動更新サブスクリプションおよび買い切り）</h2>
+    <ul>
+      <li>料金は購入確定時にユーザーのApple Accountに請求されます。</li>
+      <li>サブスクリプション（月額・年額）は、現在の契約期間終了の24時間前までにキャンセルされない限り、同期間・同額で自動更新されます。</li>
+      <li>買い切りプラン（ずっとPremium）は1回限りの請求であり、自動更新されません。すでにサブスクリプションをご契約中に買い切りプランをご購入いただいた場合は、二重課金を防ぐため、iPhoneの「設定」→「Apple Account」→「サブスクリプション」より自動更新の解約手続きを行ってください。</li>
+      <li>解約およびプラン管理は、iPhoneの「設定」→「Apple Account」→「サブスクリプション」からいつでも行えます。</li>
+      <li>無料トライアル期間が提供される場合、期間終了の24時間前までに解約しない限り有料プランへ自動移行します。</li>
+    </ul>
+
+    <h2>4. お問い合わせ</h2>
+    <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfGh4l4Fw_KhJbmuU3XAJ-YnuBfkEx0K8-0m0O3YwoOx2pWrA/viewform" target="_blank" rel="noopener noreferrer">しゃふボーシ お問い合わせフォーム</a></p>
+  </article>
+</main>
 </body>
 </html>

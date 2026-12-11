@@ -3,60 +3,250 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>サポート｜しゃふボーシ</title>
+<title>しゃふボーシ サポート</title>
+<link rel="icon" type="image/png" href="./images/favicon.png">
+<link rel="apple-touch-icon" href="./images/icon-main.png">
 <style>
+  :root {
+    --bg: #f8f8f6;
+    --surface: #ffffff;
+    --ink: #19191c;
+    --muted: #66666e;
+    --line: #e7e7e3;
+    --navy: #1b243b;
+    --navy-hover: #273352;
+  }
+  * { box-sizing: border-box; }
   body {
     margin: 0;
-    padding: 32px 20px 60px;
-    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", sans-serif;
-    background: #141a2b;
-    color: #e5e7eb;
+    padding: 40px 20px 72px;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
     line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
   }
-  .container {
-    max-width: 720px;
+  main {
+    max-width: 640px;
     margin: 0 auto;
-    background: #1b2438;
-    border-radius: 20px;
-    padding: 28px 24px;
-    border: 1px solid rgba(255,255,255,0.1);
   }
-  h1 { margin-top: 0; font-size: 24px; color: #fde68a; }
-  h2 { font-size: 16px; color: #93c5fd; margin-top: 24px; }
-  p, li { font-size: 14px; color: #d1d5db; }
-  a { color: #fde68a; }
-  .card {
-    background: rgba(255,255,255,0.05);
-    border-radius: 14px;
-    padding: 16px;
+  header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  .app-icon {
+    width: 68px;
+    height: 68px;
+    border-radius: 16px;
+    display: block;
+    box-shadow: 0 4px 14px rgba(27, 36, 59, 0.14);
+    flex-shrink: 0;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  header p {
+    margin: 4px 0 0;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 18px;
+  }
+  h2 {
+    margin: 0 0 14px;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+  }
+  .lead {
+    margin: 0;
+    font-size: 14px;
+    color: #3a3a42;
+  }
+  .levels {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+  .level-item {
+    text-align: center;
+  }
+  .level-item img {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto 6px;
+    box-shadow: 0 2px 8px rgba(27, 36, 59, 0.1);
+  }
+  .level-item span {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.35;
+  }
+  details {
+    border-top: 1px solid var(--line);
+    padding: 13px 0;
+  }
+  details:first-of-type {
+    border-top: none;
+    padding-top: 2px;
+  }
+  details:last-of-type {
+    padding-bottom: 2px;
+  }
+  summary {
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+";
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--muted);
+    flex-shrink: 0;
+  }
+  details[open] summary::after {
+    content: "−";
+  }
+  details p {
+    margin: 10px 0 2px;
+    font-size: 13.5px;
+    color: #4a4a52;
+  }
+  .contact-btn {
+    display: inline-block;
     margin-top: 14px;
+    background: var(--navy);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 11px 20px;
+    border-radius: 10px;
+    transition: background 0.15s ease;
+  }
+  .contact-btn:hover {
+    background: var(--navy-hover);
+  }
+  footer {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 12.5px;
+    color: var(--muted);
+    padding: 0 4px;
+  }
+  footer nav {
+    display: flex;
+    gap: 16px;
+  }
+  footer a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+  footer a:hover {
+    color: var(--ink);
+    text-decoration: underline;
   }
 </style>
 </head>
 <body>
-<div class="container">
-  <h1>🧢 しゃふボーシ｜公式サポート</h1>
-  <p>明日の予定から、寝る時間を自動計算。夜スマホ自動ロックアプリ「しゃふボーシ（iPhone専用）」のサポートページです。</p>
+<main>
+  <header>
+    <img class="app-icon" src="./images/icon-main.png" alt="しゃふボーシ アプリアイコン">
+    <div>
+      <h1>しゃふボーシ</h1>
+      <p>明日の予定から、寝る時間を自動計算。iPhone専用サポートページ</p>
+    </div>
+  </header>
 
-  <h2>よくある質問（FAQ）</h2>
-  <div class="card">
-    <p><strong>Q. ロック中に急用や災害でアプリを使いたくなったら？</strong><br>
-    アプリ本体の「非常口（今夜のロックを終える）」から、3秒長押しでいつでも今夜のロックを解除できます（延長ゼロ設定ONでも利用可能です）。</p>
-    <p><strong>Q. カレンダーや選んだアプリのデータは外部に送信されますか？</strong><br>
-    いいえ。すべての計算・アプリ選択・録音音声はiPhone端末内のみで完結し、外部サーバーへの送信や広告利用は一切行いません。</p>
-    <p><strong>Q. サブスクリプションの解約・復元方法は？</strong><br>
-    解約はiPhoneの「設定」→「Apple Account」→「サブスクリプション」からいつでも可能です。機種変更時の復元はアプリ内のPremium画面「購入を復元する」をタップしてください。</p>
-  </div>
+  <section>
+    <h2>このアプリについて</h2>
+    <p class="lead">明日の最初の予定と今日の帰宅目安から、今夜スマホを閉じる時刻を自動で決めてくれる夜スマホ対策アプリです。1週間の延長回数などに応じて、ホーム画面のボーシの顔も4段階で変わります。</p>
+    <div class="levels" aria-label="しゃふ度に応じた4段階アイコン">
+      <div class="level-item">
+        <img src="./images/icon-lv1.png" alt="Lv.1 ギリ優良しゃふ">
+        <span>Lv.1<br>ギリ優良しゃふ</span>
+      </div>
+      <div class="level-item">
+        <img src="./images/icon-lv2.png" alt="Lv.2 ほぼ優良市民">
+        <span>Lv.2<br>ほぼ優良市民</span>
+      </div>
+      <div class="level-item">
+        <img src="./images/icon-lv3.png" alt="Lv.3 夜ふかし見習い">
+        <span>Lv.3<br>夜ふかし見習い</span>
+      </div>
+      <div class="level-item">
+        <img src="./images/icon-lv4.png" alt="Lv.4 深夜の住民">
+        <span>Lv.4<br>深夜の住民</span>
+      </div>
+    </div>
+  </section>
 
-  <h2>お問い合わせ</h2>
-  <p>不具合の報告・ご要望・ご質問は、以下のお問い合わせフォームよりご連絡ください。</p>
-  <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfGh4l4Fw_KhJbmuU3XAJ-YnuBfkEx0K8-0m0O3YwoOx2pWrA/viewform" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#f5b82e;color:#111827;font-weight:700;text-decoration:none;padding:10px 18px;border-radius:10px;">お問い合わせフォームを開く</a></p>
+  <section>
+    <h2>困ったとき・よくある質問</h2>
 
-  <h2>規約・ポリシー</h2>
-  <ul>
-    <li><a href="./privacy-policy.html">プライバシーポリシー</a></li>
-    <li><a href="./terms.html">利用規約</a></li>
-  </ul>
-</div>
+    <details>
+      <summary>ロック中に急用や災害でアプリを開きたくなったら？</summary>
+      <p>アプリ内の「非常口（今夜のロックを終える）」から、3秒長押しでいつでも今夜のロックを解除できます。延長ゼロ設定をONにしている場合でも利用できます。</p>
+    </details>
+
+    <details>
+      <summary>予定を変更したのにロック時刻が変わっていないときは？</summary>
+      <p>iOSの仕様上、アプリを閉じている間の予定変更はすぐ反映されないことがあります。アプリを一度開くか、ロック2時間前の通知をタップすると最新の予定で再計算されます。</p>
+    </details>
+
+    <details>
+      <summary>カレンダーや選んだアプリの情報は外に送られますか？</summary>
+      <p>いいえ。予定の計算、選んだアプリの情報、録音したボイスはすべてiPhoneの中だけで完結し、外部サーバーへの送信や広告利用は一切行っていません。</p>
+    </details>
+
+    <details>
+      <summary>サブスクリプションの解約・購入の復元はどうすればいいですか？</summary>
+      <p>解約はiPhoneの「設定」→ 一番上の「Apple Account」→「サブスクリプション」からいつでも手続きできます。機種変更後の復元は、アプリ内のPremium画面にある「購入を復元する」を押してください。</p>
+    </details>
+  </section>
+
+  <section>
+    <h2>お問い合わせ</h2>
+    <p class="lead">うまく動かないところや「こんな機能がほしい」といったご要望があれば、下のフォームから気軽に送ってください。</p>
+    <a class="contact-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfGh4l4Fw_KhJbmuU3XAJ-YnuBfkEx0K8-0m0O3YwoOx2pWrA/viewform" target="_blank" rel="noopener noreferrer">お問い合わせフォームを開く</a>
+  </section>
+
+  <footer>
+    <span>© 2026 しゃふボーシ</span>
+    <nav>
+      <a href="./privacy-policy.html">プライバシーポリシー</a>
+      <a href="./terms.html">利用規約</a>
+    </nav>
+  </footer>
+</main>
 </body>
 </html>
